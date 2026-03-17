@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="DeathDiary:jar">
+    <output-path>$USER_HOME$/OneDrive/Desktop/BuildTools/plugins</output-path>
+    <root id="archive" name="DeathDiary.jar">
+      <element id="module-output" name="DeathDiary" />
+    </root>
+  </artifact>
+</component>

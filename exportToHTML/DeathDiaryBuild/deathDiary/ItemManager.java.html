@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>ItemManager.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+ItemManager.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">DeathDiaryBuild</span><span class="s2">.</span><span class="s1">deathDiary</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">bukkit</span><span class="s2">.</span><span class="s1">Material</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">bukkit</span><span class="s2">.</span><span class="s1">inventory</span><span class="s2">.</span><span class="s1">ItemStack</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">bukkit</span><span class="s2">.</span><span class="s1">inventory</span><span class="s2">.</span><span class="s1">meta</span><span class="s2">.</span><span class="s1">BookMeta</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">ArrayList</span><span class="s2">;</span>
+<span class="s0">public class </span><span class="s1">ItemManager </span><span class="s2">{</span>
+    <span class="s0">public static </span><span class="s1">ItemStack DeathDiary</span><span class="s2">;</span>
+    <span class="s0">public static </span><span class="s1">BookMeta bookMeta</span><span class="s2">;</span>
+    <span class="s0">public static void </span><span class="s1">CreateDeathDiary</span><span class="s2">(){</span>
+        <span class="s1">DeathDiary </span><span class="s2">= </span><span class="s0">new </span><span class="s1">ItemStack</span><span class="s2">(</span><span class="s1">Material</span><span class="s2">.</span><span class="s1">WRITABLE_BOOK</span><span class="s2">);</span>
+        <span class="s1">bookMeta </span><span class="s2">= (</span><span class="s1">BookMeta</span><span class="s2">) </span><span class="s1">DeathDiary</span><span class="s2">.</span><span class="s1">getItemMeta</span><span class="s2">();</span>
+        <span class="s1">ArrayList</span><span class="s2">&lt;</span><span class="s1">String</span><span class="s2">&gt; </span><span class="s1">lore </span><span class="s2">= </span><span class="s0">new </span><span class="s1">ArrayList</span><span class="s2">&lt;&gt;();</span>
+        <span class="s1">lore</span><span class="s2">.</span><span class="s1">add</span><span class="s2">(</span><span class="s3">&quot;§4The Worst Murder Weapon In The History Of Mankind.&quot;</span><span class="s2">);</span>
+        <span class="s1">bookMeta</span><span class="s2">.</span><span class="s1">setDisplayName</span><span class="s2">(</span><span class="s3">&quot;§8DeathDiary&quot;</span><span class="s2">);</span>
+        <span class="s1">bookMeta</span><span class="s2">.</span><span class="s1">setLore</span><span class="s2">(</span><span class="s1">lore</span><span class="s2">);</span>
+        <span class="s1">DeathDiary</span><span class="s2">.</span><span class="s1">setItemMeta</span><span class="s2">(</span><span class="s1">bookMeta</span><span class="s2">);</span>
+
+
+
+    <span class="s2">}</span>
+
+<span class="s2">}</span></pre>
+</body>
+</html>

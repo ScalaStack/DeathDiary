@@ -1,0 +1,65 @@
+name: DeathDiary
+version: '1.0-SNAPSHOT'
+main: DeathDiaryBuild.deathDiary.DeathDiary
+api-version: '1.21'
+commands:
+  givediary:
+    usage: /<command> <player>
+    permission: deathnote.givediary
+    permission-message: You do not have permission to you use that command!
+
+  removediary:
+    usage: /<command> <player>
+    permission: deathnote.removediary
+    permission-message: You do not have permission to you use that command!
+
+
+  add-recipe:
+    usage: /<command>
+    permission: deathnote.addrecipe
+    permission-message: You do not have permission to you use that command!
+
+  remove-recipe:
+    usage: /<command>
+    permission: deathnote.removerecipe
+    permission-message: You do not have permission to you use that command!
+
+  give-death-eyes:
+    usage: /<command> <player>
+    permission: deathnote.givedeatheyes
+    permission-message: You do not have permission to you use that command!
+
+  remove-death-eyes:
+    usage: /<command> <player>
+    permission: deathnote.removedeatheyes
+    permission-message: You do not have permission to you use that command!
+
+  renote:
+    usage: /<command> <firstarg>
+
+  hidelore:
+    usage: /<command>
+
+permissions:
+  deathnote.givediary:
+    description: Allows someone to you use /givediary
+    default: op
+  deathnote.removediary:
+    description: Allows someone to you use /removediary
+    default: op
+
+  deathnote.addrecipe:
+    description: Allows someone to you use /addrecipe
+    default: op
+
+  deathnote.removerecipe:
+    description: Allows someone to use /removerecipe
+    default: op
+
+  deathnote.givedeatheyes:
+    description: Allows someone to use /give-death-eyes
+    default: op
+
+  deathnote.removedeatheyes:
+    description: Allows someone to use /remove-death-eyes
+    default: op

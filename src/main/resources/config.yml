@@ -1,0 +1,15 @@
+allow_heart_attack: true
+allow_burns: true
+allow_asphyxiation: true
+allow_poison: true
+allow_starvation: true
+allow_frostbite: true
+allow_accidental_dead: true
+allow_explosion: true
+allow_big_explosion: true
+allow_very_big_explosion: true
+allow_impalement: true
+allow_fall: true
+allow_compression: true
+allow_disease: true
+allow_custom_book: true
